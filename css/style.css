@@ -1,0 +1,257 @@
+/* Formas de acionar os seletores: 
+
+seletor{
+    propriedade: valor;
+}
+
+tag{}
+
+.classe{}
+
+#identificador{}
+
+*/
+
+*{ /* O asterisco sozinho engloba todas as tags */
+    margin: 0; /* Zerando todas as margens externas */
+    padding: 0; /* Zerando todas as margens internas */
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px;
+}
+
+body{
+    font-family: arial, sans-serif; /* Padronizando a fonte */
+    font-size: 1.6rem; /* `Padronizando o tamanho de todas as fontes */
+}
+
+header{
+    background-color: #537310; /* Alterou a cor de fundo do cabeçalho */
+    display: flex; /* Separar os itens do cabeçalho */
+    justify-content: space-between; /* Posicionar a colr na esquerda e a barra de navegação na esquerda */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    align-items: center; /* Centralizar os itens do cabeçalho */
+    position: fixed; /* Manter o cabeçalho mesmo quando descer a tela */
+    width: 100%; /* Cabeçalho ocupar horizontalmente toda a tela */
+    padding: 10px 20px;
+    min-height: 60px;
+}
+
+.logo{
+    font-size: 2rem; /* Alterando o tamanho da fonte usando multiplicador */
+    font-weight: 700; /* Alterando a expessura da fonte */
+    color: #F2CB05; /* Alterando a cor da fonte */
+    text-decoration: none; /* No caso, aqui removeu o sublinhado do texto */
+    padding-left: 21px; /* Adicionando espaçamento à esquerda da fonte */
+    text-shadow: 1px 1px #010440;
+}
+
+.logo img{
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    object-fit: cover;
+    display: inline-block;
+}
+
+.barra_nav ul{
+    display: flex; /* Organizar a lista lado a lado */
+    list-style: none; /* No caso, remover os pontos da lista */
+    gap: 5;
+}
+
+.barra_nav a:link, a:visited{
+    text-decoration: none; /* Remover o sublinhado */
+    font-size: 1.5rem; /* Alterando o tamanho da fonte usando multiplicador */
+    padding: 10px 15px;
+    color: #010440; /* Cor "normal */
+    text-shadow: 1px 1px #294006;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.barra_nav a:hover, a:active{
+    background-color: #B3BF88; /* Cor quando o mouse passa por cima */
+    color: #F2CB05; /* Cor quando o mouse passa por cima */
+    text-shadow: 1px 1px #294006;
+}
+
+#hero{
+    background-image: url('../img/hero.jpg');
+    border: 2px solid #fff;
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 0 !important;
+}
+
+h1{
+    text-align: center;
+    padding: 40px 0;
+    font-size: 4rem;
+}
+
+section{
+    padding: 50px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+#about{
+    background-color:#B3BF88;
+    color: #010440;
+    text-shadow: 1px 1px #F2CB05;
+}
+
+#about p{
+    font-size: 2.5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-variant: small-caps;
+    text-align: center;
+    line-height: 3.2rem;
+    max-width: 1500px;
+    margin: 0 auto;
+    color: #000;
+    text-shadow: none;
+    
+}
+
+#gallery{
+    background-color:#B3BF88;
+    display: block;
+    text-align: center;
+    color: #010440;
+    text-shadow: 1px 1px #F2CB05;
+}
+
+
+#gallery img{
+
+width: 300px;
+height: 200px;
+object-fit: cover;
+display: inline-block;
+margin: 15px;
+border: 2px solid #fff;
+border-radius: 10px;
+box-shadow: 5px 5px 20px rgba(13,13,13,0.5);
+transition: transform 0.3s ease;
+}
+
+#gallery img:hover{
+    transform: scale(2.05);
+}
+
+table {
+  width: 50%; /* Defina uma largura menor que 100% */
+  margin: 0 auto; /* Centraliza a tabela horizontalmente */
+}
+
+#calendario{
+    background-color:#B3BF88;
+    display: block;
+    text-align: center;
+    color: #010440;
+    text-shadow: 1px 1px #F2CB05;
+}
+
+#calendario p, ul{
+    font-size: 2rem;
+    text-align: center;
+    line-height: 2.2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: #000;
+    text-shadow: none;
+    
+}
+
+#calendario img{
+
+width: 200px;
+height: 100px;
+object-fit:cover;
+display: inline-block;
+margin: 15px;
+border: 2px solid #fff;
+border-radius: 10px;
+box-shadow: 5px 5px 20px rgba(13,13,13,0.5);
+transition: transform 0.3s ease;
+}
+
+#calendario img:hover{
+    transform: scale(1.10);
+}
+
+#map{
+    padding: 0 !important;
+}
+
+#contact{
+    background-color: #03A62C;
+    align-items: center;
+    font-size: 1.5rem;
+
+}
+
+#contact form{
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+#contact label{
+    font-size: 1.form;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#contact input, #contact textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 8px; 
+}
+
+#contact button{
+    background-color: #000;
+    color:#fff;
+    font-size: 1.6rem;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+#contact button:hover{
+    background-color: #537310;
+}
+
+footer{
+    background-color:#fff;
+    padding: 20px 10px;
+    text-align: center;
+    color: #000;
+}
+
+footer a{
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
